@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    @include('partials.favicon')
     <title>@yield('title', 'G&M Autospares') - Quality Used Car Parts | NZ</title>
     <meta name="description" content="@yield('meta_description', 'G&M Autospares - quality used automotive parts in New Zealand. Browse our parts catalogue and find what you need.')">
     @include('partials.canonical')
