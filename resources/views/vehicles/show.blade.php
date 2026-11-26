@@ -202,7 +202,7 @@
                                     <div class="info-box">
                                         <div class="info-box_icon"><i class="fa-solid fa-location-dot"></i></div>
                                         <div class="info-contnt">
-                                            <p class="info-box_text">Hamilton, New Zealand</p>
+                                            <p class="info-box_text">Te Awamutu, New Zealand</p>
                                         </div>
                                     </div>
                                 </div>

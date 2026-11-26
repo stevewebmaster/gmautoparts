@@ -149,7 +149,7 @@
                         <h2 class="sec-title">Vehicle Range and Brands</h2>
                         <p class="sec-text">Our range comprises vehicles from 1997-2013.</p>
                     </div>
-                    <div class="row gy-4">
+                    <div class="row gy-4 justify-content-center">
                         <div class="col-md-6">
                             <div class="why-card-2 h-100">
                                 <div class="box-content">
@@ -169,24 +169,8 @@
                         <div class="col-md-6">
                             <div class="why-card-2 h-100">
                                 <div class="box-content">
-                                    <h3 class="box-title">Hyundai</h3>
-                                    <p class="box-text">Late Sonata, Elantra, 4WD Tucson and Santa Fe</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="why-card-2 h-100">
-                                <div class="box-content">
                                     <h3 class="box-title">Daihatsu</h3>
                                     <p class="box-text">Terios, Charade, Sirion, YRV</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="why-card-2 h-100">
-                                <div class="box-content">
-                                    <h3 class="box-title">Suzuki</h3>
-                                    <p class="box-text">Late Swifts, SX4, Aerio</p>
                                 </div>
                             </div>
                         </div>

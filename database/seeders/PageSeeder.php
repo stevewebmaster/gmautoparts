@@ -19,9 +19,7 @@ class PageSeeder extends Seeder
 <ul>
 <li><strong>GM:</strong> HSV, Commodore, Astra, Vectra, Barina, Epica, Cruze, Captiva, Viva, Opel, Combo, Adventra, Crewman</li>
 <li><strong>Chrysler:</strong> 300c, PT Cruiser, Voyager Van</li>
-<li><strong>Hyundai:</strong> Late Sonata, Elantra, 4wd Tucson &amp; Santa Fe</li>
 <li><strong>Daihatsu:</strong> Terios, Charade, Sirion, Yrv</li>
-<li><strong>Suzuki:</strong> Late Swifts, SX4, Aerio</li>
 </ul>
 <p>We have new stock arriving daily, so if we cannot supply today we may be able to in the near future.</p>
 <p>We ship NZ wide using all major courier &amp; freight companies and also ship overseas. We offer fast &amp; friendly service from our knowledgeable staff.</p>',
